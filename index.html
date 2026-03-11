@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Checkout Calculator</title>
+
+        <meta charset="UTF-8">
+        <meta name="Alejiah" content="checkout calculator">
+    </head>
+    
+    <body>
+        <form name="grocery-form" action="checkout.html" onsubmit="return validateForm()">
+            <label for="name">Your name:</label>
+            <input type="text" name="name" id="name" required>
+
+            <br><br>
+
+            <p>Choose what to buy:</p>
+            <p>1. Novel book (P1,500)</p>
+            <p>2. Comic book (P650)</p>
+
+            <br>
+
+            <label for="item1">Item 1:</label>
+            <input type="number" name="item1" id="item1" required min="0">
+
+            <br>
+
+            <label for="item2">Item 2:</label>
+            <input type="number" name="item2" id="item2" required min="0">
+
+            <br><br>
+
+            <label for="money">Payment:</label>
+            <input type="number" name="money" id="money" required min="0">
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+
+        </form>
+
+        <script src="index.js"></script>
+    </body>
+    <html>
